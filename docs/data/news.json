@@ -1,186 +1,85 @@
 {
-  "updated_at": "2026-11-23T12:27:06.240337+09:00",
-  "updated_at_ko": "2026-11-23 12:27",
-  "today": "2026-11-23",
+  "updated_at": "2026-11-24T15:41:02.075857+09:00",
+  "updated_at_ko": "2026-11-24 15:41",
+  "today": "2026-11-24",
   "sources": [
     {
       "source": "한화오션 (국내)",
       "query": "한화오션 잠수함",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+%EC%9E%A0%EC%88%98%ED%95%A8&hl=ko&gl=KR&ceid=KR:ko (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "HD현대중공업 (국내)",
       "query": "HD현대중공업 잠수함 OR 현대중공업 잠수함",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85+%EC%9E%A0%EC%88%98%ED%95%A8+OR+%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85+%EC%9E%A0%EC%88%98%ED%95%A8&hl=ko&gl=KR&ceid=KR:ko (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "국내 잠수함 수출 종합",
       "query": "한국 잠수함 수출 OR 잠수함 수주 OR 잠수함 계약",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%ED%95%9C%EA%B5%AD+%EC%9E%A0%EC%88%98%ED%95%A8+%EC%88%98%EC%B6%9C+OR+%EC%9E%A0%EC%88%98%ED%95%A8+%EC%88%98%EC%A3%BC+OR+%EC%9E%A0%EC%88%98%ED%95%A8+%EA%B3%84%EC%95%BD&hl=ko&gl=KR&ceid=KR:ko (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "연합뉴스",
       "query": "site:yna.co.kr 잠수함 (한화오션 OR HD현대 OR 현대중공업)",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ayna.co.kr+%EC%9E%A0%EC%88%98%ED%95%A8+%28%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+OR+HD%ED%98%84%EB%8C%80+OR+%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%29&hl=ko&gl=KR&ceid=KR:ko (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "조선비즈",
       "query": "site:biz.chosun.com 잠수함 (한화오션 OR HD현대 OR 현대중공업)",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Abiz.chosun.com+%EC%9E%A0%EC%88%98%ED%95%A8+%28%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98+OR+HD%ED%98%84%EB%8C%80+OR+%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85%29&hl=ko&gl=KR&ceid=KR:ko (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "Naval News",
       "query": "site:navalnews.com (Hanwha Ocean submarine OR HD Hyundai submarine OR South Korea submarine export)",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Anavalnews.com+%28Hanwha+Ocean+submarine+OR+HD+Hyundai+submarine+OR+South+Korea+submarine+export%29&hl=en-US&gl=US&ceid=US:en (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "Defense News",
       "query": "site:defensenews.com (Hanwha Ocean submarine OR HD Hyundai submarine OR South Korea submarine)",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Adefensenews.com+%28Hanwha+Ocean+submarine+OR+HD+Hyundai+submarine+OR+South+Korea+submarine%29&hl=en-US&gl=US&ceid=US:en (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "Naval Technology",
       "query": "site:naval-technology.com (Hanwha Ocean submarine OR HD Hyundai submarine OR South Korea submarine)",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Anaval-technology.com+%28Hanwha+Ocean+submarine+OR+HD+Hyundai+submarine+OR+South+Korea+submarine%29&hl=en-US&gl=US&ceid=US:en (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "Breaking Defense",
       "query": "site:breakingdefense.com (Hanwha Ocean submarine OR South Korea submarine)",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Abreakingdefense.com+%28Hanwha+Ocean+submarine+OR+South+Korea+submarine%29&hl=en-US&gl=US&ceid=US:en (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "Janes",
       "query": "site:janes.com (Hanwha Ocean submarine OR HD Hyundai submarine OR South Korea submarine)",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=site%3Ajanes.com+%28Hanwha+Ocean+submarine+OR+HD+Hyundai+submarine+OR+South+Korea+submarine%29&hl=en-US&gl=US&ceid=US:en (Caused by ResponseError('too many 503 error responses')) | body: "
     },
     {
       "source": "Google News 종합(영문)",
       "query": "Hanwha Ocean submarine OR HD Hyundai Heavy Industries submarine OR South Korea submarine export",
       "found_today": false,
       "count_today": 0,
-      "error": null
+      "error": "HTTP error (status=None): HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=Hanwha+Ocean+submarine+OR+HD+Hyundai+Heavy+Industries+submarine+OR+South+Korea+submarine+export&hl=en-US&gl=US&ceid=US:en (Caused by ResponseError('too many 503 error responses')) | body: "
     }
   ],
-  "articles": [
-    {
-      "title": "29조 '장보고N' 핵잠 수주전 개막…SMR 앞세운 HD현대중공업, 설욕전 시동 - 리버티코리아포스트",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hNWFTUEx3NzROZTAyeWFCTTVSUzVLVFNYT3c2VkRabktYZUhpdXYtMm91ak1RZXpreHlvYnFBQ0lBLTNwdUZWMnAyZng2MFkzcmZYMDRZaEhyS2Iya2Eya2EwONIBZ0FVX3lxTFBRbjdvTldwTlVWQzJ3VEg1WE5MNm0tazlscDUzdW5WRTMxSlIzb1NlbF9aUDRUVWZuUGVnT0g1Wm5xSlBxYVlaQmh4N2tFbHBsTDBjbDJ4czJscHhhNHJSQ21oaDdCY0E?oc=5",
-      "description": "29조 '장보고N' 핵잠 수주전 개막…SMR 앞세운 HD현대중공업, 설욕전 시동 리버티코리아포스트",
-      "published": "2026-11-20T08:09:26+00:00",
-      "source": "한화오션 (국내)",
-      "id": "70d2bee01f3e9eab",
-      "relevance": 90,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "계약/선정",
-      "new_today": false,
-      "published_ko": "2026-11-20 17:09",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "사업/수출",
-        "계약/선정"
-      ]
-    },
-    {
-      "title": "29조 '장보고N' 수주전...한화오션 '건조 경험' vs. HD현대중공업 '원자력 기술' - 소비자가 만드는 신문",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQWTZhOXE5QVhQdXB3TS1LalNtY1pmZkUtVEtFd0NDRU5QRG16UzBlenRYUndJUmdBbnZ3VnQwVGltV3ZRRmZTVUQ5VnNlbVotWjV5YUVsRGJyS1lRUnVqQzJPNE5CQVpVU0FTcjR2NGtsY3c?oc=5",
-      "description": "29조 '장보고N' 수주전...한화오션 '건조 경험' vs. HD현대중공업 '원자력 기술' 소비자가 만드는 신문",
-      "published": "2026-11-20T01:25:40+00:00",
-      "source": "한화오션 (국내)",
-      "id": "e9db3f23b6ad6f34",
-      "relevance": 90,
-      "companies": [
-        "한화오션",
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "계약/선정",
-      "new_today": false,
-      "published_ko": "2026-11-20 10:25",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션, HD현대중공업",
-        "사업/수출",
-        "계약/선정"
-      ]
-    },
-    {
-      "title": "장보고N 원자로 '관급' 확정…수주전 무게 한화오션으로 - 리드경제",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PQmZ5YU9vVUJZV19qcW9jdXU4d3Rrd2J3WHBoUkJUekpQaks1WDBqbEJNLUhjdmtqZHNPVmtHN0RuUlh0RG01dkwzb1pSLW5FU0MzeWRnaE5vcndqRWxSNno0cFNUVHA0MHROcGE1a0Y?oc=5",
-      "description": "장보고N 원자로 '관급' 확정…수주전 무게 한화오션으로 리드경제",
-      "published": "2026-11-18T23:37:00+00:00",
-      "source": "한화오션 (국내)",
-      "id": "8e5eb01d2fe96505",
-      "relevance": 90,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "계약/선정",
-      "new_today": false,
-      "published_ko": "2026-11-19 08:37",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "사업/수출",
-        "계약/선정"
-      ]
-    },
-    {
-      "title": "핵잠수함 시대 예고…한화오션·HD현대 다시 붙을까 - 비즈워치",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VQkMxUWlKQXBoQzk1LWFqVE9LU085QWx3eFRQLXIzSlZoUS1kajNadmZ2VktzeXNlUFpnM0stZUI0SUpTWEk1dGFfVEpNakUwMGFuZ2JPem1tSS1wUWxVWTEwbWxSZDhzLWQ4bQ?oc=5",
-      "description": "핵잠수함 시대 예고…한화오션·HD현대 다시 붙을까 비즈워치",
-      "published": "2026-11-18T21:50:02+00:00",
-      "source": "한화오션 (국내)",
-      "id": "2dac701ee50031aa",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-11-19 06:50",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    }
-  ]
+  "articles": []
 }
