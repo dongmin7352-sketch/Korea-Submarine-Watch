@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-26T13:38:52.199732+09:00",
-  "updated_at_ko": "2026-11-26 13:38",
-  "today": "2026-11-26",
+  "updated_at": "2026-11-27T13:42:53.960596+09:00",
+  "updated_at_ko": "2026-11-27 13:42",
+  "today": "2026-11-27",
   "sources": [
     {
       "source": "한화오션 (국내)",
       "query": "한화오션 잠수함",
-      "found_today": true,
-      "count_today": 3,
+      "found_today": false,
+      "count_today": 0,
       "error": null
     },
     {
       "source": "HD현대중공업 (국내)",
       "query": "HD현대중공업 잠수함 OR 현대중공업 잠수함",
-      "found_today": false,
-      "count_today": 0,
+      "found_today": true,
+      "count_today": 1,
       "error": null
     },
     {
       "source": "국내 잠수함 수출 종합",
       "query": "한국 잠수함 수출 OR 잠수함 수주 OR 잠수함 계약",
-      "found_today": false,
-      "count_today": 0,
+      "found_today": true,
+      "count_today": 1,
       "error": null
     },
     {
@@ -234,6 +234,30 @@
         "기업 언급: 한화오션",
         "사업/수출",
         "계약/선정"
+      ]
+    },
+    {
+      "title": "이상균·조민수 HD현대중공업 공동대표, 올해만 5명 숨져…잠수함 화재부터 추락까지 - CEO저널",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zNWNFREJUOXV0dDRWMHo2VE4yMVJRbFJKeFdkdHdLMUxJUExJNWJENzcwZEJielBpeTNkQmtxWHdkM01pOUdhTXhpS1lWTmhwR0d4QjV2YmRRQ2Zld3JOUHJFdEFqUdIBa0FVX3lxTE1GX0lxRTZ6WENvdzd2eWMyTExEXzRZTDJyZlZmbk1FdXI1SC1DN3lfOWVCVjlPMERBQ1ZlLW5XczF3eml3OUVXNEZYdjF4cUJocWJoMnB0UmU2cGNtSkxlUUM1OW5BOWEzSTdJ?oc=5",
+      "description": "이상균·조민수 HD현대중공업 공동대표, 올해만 5명 숨져…잠수함 화재부터 추락까지 CEO저널",
+      "published": "2026-11-27T00:05:00+00:00",
+      "source": "HD현대중공업 (국내)",
+      "id": "024e1b308e879939",
+      "relevance": 75,
+      "companies": [
+        "HD현대중공업"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": true,
+      "published_ko": "2026-11-27 09:05",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 4,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: HD현대중공업",
+        "관련 동향"
       ]
     },
     {
