@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-04T20:24:01.930892+09:00",
-  "updated_at_ko": "2026-12-04 20:24",
-  "today": "2026-12-04",
+  "updated_at": "2026-12-05T13:01:09.611047+09:00",
+  "updated_at_ko": "2026-12-05 13:01",
+  "today": "2026-12-05",
   "sources": [
     {
       "source": "한화오션 (국내)",
       "query": "한화오션 잠수함",
-      "found_today": true,
-      "count_today": 1,
+      "found_today": false,
+      "count_today": 0,
       "error": null
     },
     {
@@ -82,6 +82,31 @@
     }
   ],
   "articles": [
+    {
+      "title": "한화오션, 칠레 해군에 '잠수함·호위함 통합패키지' 제안…글로벌 특수선 수주전 경쟁 심화 - 리버티코리아포스트",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLS2VfQVZwLUp2c2VkMk8yMENjQWd3WDBGbmdvRHZ1bW5YcXVMY1J2MGJuNlZQSW14d2dMcXQ1U2pFOUREZ0N2ZHprQUJnMHdGQ1ZhSkRuOFNYcGJOMUNqNFFsRdIBZ0FVX3lxTE10NHZ6Y0RoNUdjT0lBOC1MdHQ2R0k1UmJ1a2RyLWwzMGRJS29TdzRrWlFkVjZWMU9UQ3JoTlIwaVhHNW1NelZKUDAyMzUxWTk3NDB1Y3RWa0g0a1NNVUkzekRtTHpiczQ?oc=5",
+      "description": "한화오션, 칠레 해군에 '잠수함·호위함 통합패키지' 제안…글로벌 특수선 수주전 경쟁 심화 리버티코리아포스트",
+      "published": "2026-12-04T07:05:13+00:00",
+      "source": "한화오션 (국내)",
+      "id": "b394b81822a34fc8",
+      "relevance": 90,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "계약/선정",
+      "new_today": false,
+      "published_ko": "2026-12-04 16:05",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "사업/수출",
+        "계약/선정"
+      ]
+    },
     {
       "title": "한화오션, 칠레서 잠수함·호위함 공개…수출 정조준 - 데일리방산",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PSnNhRlBfRmpsUnBWeVlxZjRuN1FQbTRIcjBSVzl4WW9HWlMzM1hzQmNGX2Vmc095UHRZc2RuYWlKb0ExT3FCakx6M0dOUmo3aElGOUZwdTZtWDRtclVOZ2dNTVBxRlFsNWEwMi0ySXc?oc=5",
@@ -171,7 +196,7 @@
       "competitors": [],
       "countries": [],
       "program_stage": "관련 동향",
-      "new_today": true,
+      "new_today": false,
       "published_ko": "2026-12-04 11:05",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 4,
@@ -255,11 +280,11 @@
     },
     {
       "title": "한화오션, 칠레 해군에 '잠수함·호위함·무인수상정' 통합패키지 제안 - 더구루",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBleDM1blJjSlNINnkxUjAwUEFmWEN0Q3JmVVBVZHF4aHBSSG1jMG5yaXlPcEctZ1E4NXZQaGU3dnN3X2t3X083V1Q3SzFwZUU4OUp4UHpuZHUyRE1OS3lMODJjQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NMy1nYm9SbXN4ckZxUkt2dC02dlU3cmpUd1g0d0gzVW1jd3c0MEFsQUtZQWp2NW5wdElpNXJPbEd6amt6S1cyWFFGNlpMa3NSclhSNXVEaXlEUm9mbFE?oc=5",
       "description": "한화오션, 칠레 해군에 '잠수함·호위함·무인수상정' 통합패키지 제안 더구루",
       "published": "2026-12-02T04:28:50+00:00",
       "source": "한화오션 (국내)",
-      "id": "072e683d68f8d3fa",
+      "id": "a9bbaf87aae16b38",
       "relevance": 75,
       "companies": [
         "한화오션"
