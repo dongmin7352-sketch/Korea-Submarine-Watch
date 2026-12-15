@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-14T19:23:57.065085+09:00",
-  "updated_at_ko": "2026-12-14 19:23",
-  "today": "2026-12-14",
+  "updated_at": "2026-12-16T01:21:13.453468+09:00",
+  "updated_at_ko": "2026-12-16 01:21",
+  "today": "2026-12-16",
   "sources": [
     {
       "source": "한화오션 (국내)",
       "query": "한화오션 잠수함",
-      "found_today": true,
-      "count_today": 4,
+      "found_today": false,
+      "count_today": 0,
       "error": null
     },
     {
       "source": "HD현대중공업 (국내)",
       "query": "HD현대중공업 잠수함 OR 현대중공업 잠수함",
-      "found_today": true,
-      "count_today": 18,
+      "found_today": false,
+      "count_today": 0,
       "error": null
     },
     {
       "source": "국내 잠수함 수출 종합",
       "query": "한국 잠수함 수출 OR 잠수함 수주 OR 잠수함 계약",
-      "found_today": true,
-      "count_today": 3,
+      "found_today": false,
+      "count_today": 0,
       "error": null
     },
     {
       "source": "연합뉴스",
       "query": "site:yna.co.kr 잠수함 (한화오션 OR HD현대 OR 현대중공업)",
-      "found_today": true,
-      "count_today": 1,
+      "found_today": false,
+      "count_today": 0,
       "error": null
     },
     {
@@ -110,6 +110,34 @@
         "사업/수출",
         "경쟁사 언급",
         "대상국: 🇨🇦 캐나다",
+        "관련 동향"
+      ]
+    },
+    {
+      "title": "HD Hyundai eyes first submarine export as Lee heads to Peru - The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ac0o5Q2FmTWFtTGd6SXJmSHVpXzdpeDRwWHJYVENld2l1ZURkQURuYWlnTVdGekRZWnlIRkNDZEthb2x5bnBITTQtVXdnY25MOFc2Ym0zTQ?oc=5",
+      "description": "HD Hyundai eyes first submarine export as Lee heads to Peru The Korea Herald",
+      "published": "2026-12-15T06:07:16+00:00",
+      "source": "Google News 종합(영문)",
+      "id": "9e027adf382ee66f",
+      "relevance": 98,
+      "companies": [
+        "HD현대중공업"
+      ],
+      "competitors": [],
+      "countries": [
+        "🇵🇪 페루"
+      ],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-15 15:07",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: HD현대중공업",
+        "사업/수출",
+        "대상국: 🇵🇪 페루",
         "관련 동향"
       ]
     },
@@ -215,34 +243,6 @@
       "program_stage": "관련 동향",
       "new_today": false,
       "published_ko": "2026-12-10 21:05",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "사업/수출",
-        "대상국: 🇵🇪 페루",
-        "관련 동향"
-      ]
-    },
-    {
-      "title": "HD현대중공업, 페루 잠수함 사업 LOI 논의로 첫 남미 수출 추진 - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHlXdE1VYzJTQUQ1Tm55dE41djBrTjNQRzUyakdZbTNueHl0dHZVUmxRRDVyWS1xamRJYnJNX0pIeEtYZDdIV2tfMGVsZ1J6SldCTGVBLVJjazBoalhaU1JJQ085NHFCMjF3Zk5PWkRhMHFwYWt2TTFHV2l0X25QQTNLc2Y1Yll4M2RQdFNpSWpMUWRhT2hOY2FtenlGWXdpQ2JNNnpsa0pMZw?oc=5",
-      "description": "HD현대중공업, 페루 잠수함 사업 LOI 논의로 첫 남미 수출 추진 Traders Union",
-      "published": "2026-12-10T11:53:30+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "077b7af3ac4e098b",
-      "relevance": 98,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-10 20:53",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -507,31 +507,6 @@
       ]
     },
     {
-      "title": "한화오션, 7조원대 ‘그리스 잠수함’ 사업서 獨 설욕전…현지화·무장수출 조건이 관건[이현호의 방산!톡] - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TQXhfaFZESHJqZGpUdzFrS1RUeXgySDhtNkpMN3NNbm01UVNUcnpDdVdjZUNPVHN2bmt2U0d3bkc1MThDSjJPbTgtTy1vd2NKcXfSAVNBVV95cUxOSTJ6SWhRT2xRbTlaRGlVZVhldFQ0V09FN1pFdFV0R0V6MlBrVWhlbV9fbWM1cDFIQmtHdkZoOEhYQWxfQ196RWQtOVZvZ1ZyQ1BaMA?oc=5",
-      "description": "한화오션, 7조원대 ‘그리스 잠수함’ 사업서 獨 설욕전…현지화·무장수출 조건이 관건[이현호의 방산!톡] 서울경제",
-      "published": "2026-12-07T22:00:00+00:00",
-      "source": "한화오션 (국내)",
-      "id": "c503ae185a03d23a",
-      "relevance": 90,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-08 07:00",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "사업/수출",
-        "관련 동향"
-      ]
-    },
-    {
       "title": "한화오션, 칠레 해군 현대화 정조준…호위함·잠수함 수출 승부수 - 재외동포신문",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xbFA1cG94NW5BVkpHaVowY1A1c1FRNzBfY0lrTl9MZGhnWFVjenktZUszdmtXQkh6c3pWQ2t4Mk55VlRzNEIxdmxIaFZ1blhGR2JJTGp6MmttcXNkSjFVSmlKbk40SnZQYUlZRQ?oc=5",
       "description": "한화오션, 칠레 해군 현대화 정조준…호위함·잠수함 수출 승부수 재외동포신문",
@@ -582,9 +557,34 @@
       ]
     },
     {
-      "title": "한화오션, 칠레에 맞춤형 호위함·잠수함 공개…남미 함정 수출 시동 - 이데일리",
+      "title": "한화오션, 칠레에 맞춤형 호위함·잠수함 공개…남미 함정 수출 시동 - 마켓인",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91ay02T3I2Sk1sQVl6blJrZFlHaDhHdjgzRGhPMHdJczRxU2U3WUVCOEMtZ2V0Ykt1Z2UtWDlJODZjeFctcDA4Mk95TTRuU2xiNGZfNU13MU01X19uUjMxaTNqYWJBMUU3bTFOaFRvSFE0bEU?oc=5",
+      "description": "한화오션, 칠레에 맞춤형 호위함·잠수함 공개…남미 함정 수출 시동 마켓인",
+      "published": "2026-12-07T04:15:19+00:00",
+      "source": "한화오션 (국내)",
+      "id": "7cb7ed31170f5212",
+      "relevance": 90,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-07 13:15",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "사업/수출",
+        "관련 동향"
+      ]
+    },
+    {
+      "title": "한화오션, 칠레에 맞춤형 호위함·잠수함 공개…남미 함정 수출 시동 - edaily.co.kr",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeW1BV3BxRkxHVXBvQXdmLVVRdjNSZjdaU2FVWkwzeGpSYzZJWGZVMWQydVNfZXgwakdYWWZEZUJOeS1TM3J3SE5EcXBBaUVaWGVoY1BoaTZxdk5vZ0RMSmRqdjF4bXhUVTRhLXkzaHdfQnQzY3hIMmU2anRsekliZQ?oc=5",
-      "description": "한화오션, 칠레에 맞춤형 호위함·잠수함 공개…남미 함정 수출 시동 이데일리",
+      "description": "한화오션, 칠레에 맞춤형 호위함·잠수함 공개…남미 함정 수출 시동 edaily.co.kr",
       "published": "2026-12-07T04:15:19+00:00",
       "source": "한화오션 (국내)",
       "id": "4699f5d66c1376db",
@@ -657,6 +657,31 @@
       ]
     },
     {
+      "title": "한화오션 칠레 잠수함 2척 현지 건조 제안하며 수주전 승부수 - 한국신용신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzZHFwNG5VYzhObmlzNWcxVEsyVm40T2RpdUJWNU01V2ZKcGQ1RUdwakprOUVKZmppQU5BRi0zdC0xRlpIQzVrUFpfN1AwTkVLZjA5S1lsX0NZakFvdFFCWnE4bWJWaFFBdklZ?oc=5",
+      "description": "한화오션 칠레 잠수함 2척 현지 건조 제안하며 수주전 승부수 한국신용신문",
+      "published": "2026-12-02T06:48:00+00:00",
+      "source": "한화오션 (국내)",
+      "id": "f53f16c3e0ca938f",
+      "relevance": 90,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "계약/선정",
+      "new_today": false,
+      "published_ko": "2026-12-02 15:48",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "사업/수출",
+        "계약/선정"
+      ]
+    },
+    {
       "title": "HD현대중공업, 페루 1500t급 잠수함 현지 건조 승부 띄운다 - 글로벌이코노믹",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRW9hM3JEdkdVMTczUVcyLUdrOG0tOVpxMmpMYjFoNkxhTGc5RDZoZ3ZEOHZNUHhjbHl0R285SjRKRkx1eHlyUndmS1lzQmJlWlBQZjRrWUI0LUM0eGVoYXE0QjJhMDJiVGZjbVBZck03UVFIWDdQckF2U29BSDhjLTdB?oc=5",
       "description": "HD현대중공업, 페루 1500t급 잠수함 현지 건조 승부 띄운다 글로벌이코노믹",
@@ -707,6 +732,30 @@
       "tags": [
         "기업 언급: 한화오션",
         "대상국: 🇨🇦 캐나다",
+        "관련 동향"
+      ]
+    },
+    {
+      "title": "이상균·조민수 HD현대중공업 공동대표, 올해만 5명 숨져…잠수함 화재부터 추락까지 - CEO저널",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsVmVFTlBhR0tBRy1zWm50WUs4UnBnYmUyanZBV1lPMmxpekFnRlhadzl1bTg3SHB5cVVldGpZektJRlZScWxsSmRnX3dMNHFDZWRPSVFkVlhEX0doZGxIMXY4ZjBQTlXSAWtBVV95cUxQQlpmcVJZSDVLRTlQMmlYUjlFcy1LaVYzSktiMk9Jc0plWnFheXdyRWN6emtfQWVkeUdHMVFSNGowcnBvWnRVSzd5WHo5bUh5TXZtdnNkVmJUSFdkdkNZblBIQXVTSElOdGRsOA?oc=5",
+      "description": "이상균·조민수 HD현대중공업 공동대표, 올해만 5명 숨져…잠수함 화재부터 추락까지 CEO저널",
+      "published": "2026-12-15T02:50:00+00:00",
+      "source": "HD현대중공업 (국내)",
+      "id": "fc9f94bcc879fa4a",
+      "relevance": 75,
+      "companies": [
+        "HD현대중공업"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-15 11:50",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 4,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: HD현대중공업",
         "관련 동향"
       ]
     },
@@ -942,6 +991,30 @@
       "program_stage": "관련 동향",
       "new_today": false,
       "published_ko": "2026-12-11 14:25",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 4,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "관련 동향"
+      ]
+    },
+    {
+      "title": "한화오션, 록히드마틴·오넥스와 그리스 잠수함 사업 협력 - 한스경제",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OU0wxb2VGQXdqNU1zbUFUUnUwM0w5TE5NTjl0WFB0c3dvQjlNQXBsYTAyMjBfalFBXzBMOUNtVWpNVUlqS3F6bEVURkFWQ1ZzS3hQT3U3TmYwWWRzZzlTVWM0bm9RbFozc2Vj0gFvQVVfeXFMUDBqLW9NN2lkOG1fTlpRbkJkZWNweVdzSHNqcHl3SG81SV9VVTdiaUN0elk3Q3NDVWNqNDN3U0V5ZVNuRHlBdWxkbUVYelpvYnBZM0RtR3VNV3R5QmNWMGx5Mmx1dHN6VjZSa3ozWDNj?oc=5",
+      "description": "한화오션, 록히드마틴·오넥스와 그리스 잠수함 사업 협력 한스경제",
+      "published": "2026-12-11T04:49:58+00:00",
+      "source": "한화오션 (국내)",
+      "id": "07541ee35bbd22c5",
+      "relevance": 75,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-11 13:49",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 4,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -1287,30 +1360,6 @@
       ]
     },
     {
-      "title": "60조 잠수함 놓친 HD현대중공업, 온타리오와 'IP 상용화' 정조준 - 한국신용신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ESFRmSENHZ2hCdWc2eVUxRzk3YTdOVEwwZXA3YktPeHhJV1Y5M2lTdlY1cHBfQkZGa3dzTkZzaUdQcFU4S2tZSXEwbnl4SEpaWVAxZDRyaHFHNlI2WEpDNG1LLTd6cDY2MHNn?oc=5",
-      "description": "60조 잠수함 놓친 HD현대중공업, 온타리오와 'IP 상용화' 정조준 한국신용신문",
-      "published": "2026-12-10T02:24:00+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "e7c498963399e0f6",
-      "relevance": 75,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-10 11:24",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "관련 동향"
-      ]
-    },
-    {
       "title": "한화오션, 칠레서 맞춤형 호위함·잠수함 공개…차기 함정 겨냥 - 매일일보",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ob1JDYzUxenNQcDFLSGVhQmpUT094VDE0LWFhX3N3MHM2OEZ3Z1FOZ3hXNUhKMml6VVJYOEthNWp3eV9sSFl6eldTMDJ4SnVVanVpMC0wQjZfY0dVOW00YU5GUDg?oc=5",
       "description": "한화오션, 칠레서 맞춤형 호위함·잠수함 공개…차기 함정 겨냥 매일일보",
@@ -1359,12 +1408,12 @@
       ]
     },
     {
-      "title": "한화오션, ‘ExpoNaval 2026’ 참가…칠레에 호위함·잠수함 제안 - dt.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Ta3ppOVQ3RDhjLTJSemw0UUk2ZVZsaVdJamgyTTZNNFhPSDZRN09tbV9adUN3Tk9LRUMwS1hxZ2FCTHZoT2o4c0h1VGFldw?oc=5",
-      "description": "한화오션, ‘ExpoNaval 2026’ 참가…칠레에 호위함·잠수함 제안 dt.co.kr",
-      "published": "2026-12-07T07:55:43+00:00",
+      "title": "한화오션, 칠레서 해양방산 세일즈…맞춤형 호위함·잠수함 소개 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lTV9IaXZ5VjFtRkR5YXRfYjg2d3NDWXpXaU85MDN1QXN0YzJtbWpleXQ0NFE2ZmoxRTJUS182eDRhcHdfVHdXMWQyRFlFYWIyN0RxUVNMa0JFOFHSAWBBVV95cUxQQkZZNldUSjc2VkFRMWlJemxSZklScWtoNEhqSjRObXRoWkFnbURwSVBPNDNPZTR3dzROSjNlZjhKa2NiMVE0RGpxNVBpVkc2Q1pYX3V5R2htbHZmdTVUVFA?oc=5",
+      "description": "한화오션, 칠레서 해양방산 세일즈…맞춤형 호위함·잠수함 소개 연합뉴스",
+      "published": "2026-12-07T08:00:00+00:00",
       "source": "한화오션 (국내)",
-      "id": "84b41326b7b125b9",
+      "id": "292d82c454dbfc26",
       "relevance": 75,
       "companies": [
         "한화오션"
@@ -1373,7 +1422,31 @@
       "countries": [],
       "program_stage": "관련 동향",
       "new_today": false,
-      "published_ko": "2026-12-07 16:55",
+      "published_ko": "2026-12-07 17:00",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 4,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "관련 동향"
+      ]
+    },
+    {
+      "title": "한화오션 '칠레 맞춤' 잠수함 공개..정부, 금융지원 거들어 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3aUN5TTNORG1PV0dtb1h2cE5uRG1wdU1hMEhZcWM0ZTJpWDl4eExLN21fbUUyRERIU19TUk5iSjRUeFZ1WXRmS01ud2tfR0U0UHdqV1ZMNlAyUQ?oc=5",
+      "description": "한화오션 '칠레 맞춤' 잠수함 공개..정부, 금융지원 거들어 파이낸셜뉴스",
+      "published": "2026-12-07T08:00:00+00:00",
+      "source": "한화오션 (국내)",
+      "id": "ed770bc9fb021251",
+      "relevance": 75,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-07 17:00",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 4,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -1455,30 +1528,6 @@
       ]
     },
     {
-      "title": "한화오션 '칠레 맞춤' 잠수함 공개..정부, 금융지원 거들어 - 파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3aUN5TTNORG1PV0dtb1h2cE5uRG1wdU1hMEhZcWM0ZTJpWDl4eExLN21fbUUyRERIU19TUk5iSjRUeFZ1WXRmS01ud2tfR0U0UHdqV1ZMNlAyUQ?oc=5",
-      "description": "한화오션 '칠레 맞춤' 잠수함 공개..정부, 금융지원 거들어 파이낸셜뉴스",
-      "published": "2026-12-07T05:57:38+00:00",
-      "source": "한화오션 (국내)",
-      "id": "ed770bc9fb021251",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-07 14:57",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
       "title": "한화오션, 칠레 현지 맞춤 설계된 호위함·잠수함 소개…남미 시장 공략 - 전자신문",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41MURrYjQxU0ROSmpDLXdEU1NKN0RaaDhkWTd0eGZPaldFRHNjWGotb1Q3dV9UaWJlVE9fX3V2Unp0UXphQ1dzUTlxaXB1Zw?oc=5",
       "description": "한화오션, 칠레 현지 맞춤 설계된 호위함·잠수함 소개…남미 시장 공략 전자신문",
@@ -1551,78 +1600,6 @@
       ]
     },
     {
-      "title": "한화오션 칠레 해군에 맞춤형 호위함·잠수함 제안, 남미 해양방산 시장 공략 - 비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJZm9SU2hfUy12WUNyUGhMbGxzS3R1SkVpYWdqUnNYclhoVTZGRmhoZGtzUExWU1J6cEhNR2otSlpSbGowSjVFZW90VC1qMm5mNTFlVVI0T0d3eU9IdWNkRnA2dmVEajJUSTNqNVM0b2xMTFU?oc=5",
-      "description": "한화오션 칠레 해군에 맞춤형 호위함·잠수함 제안, 남미 해양방산 시장 공략 비즈니스포스트",
-      "published": "2026-12-07T04:20:22+00:00",
-      "source": "한화오션 (국내)",
-      "id": "68de822fdb979ddc",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-07 13:20",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
-      "title": "한화오션, 칠레 현지 맞춤 설계된 호위함·잠수함 소개 - 한화그룹",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XZUlXQmNzQ3FLODg5MG5OajJaejdIdUpBVzhETjJXcklfZ2RxejZkYkExOVdkQmdhNGZiSW1lNnBTV2tHSkZNZllDX3YxQlpSMlV3M1ZsNEloNVdCR0VyMXE0VVdueWczcmoyZFlYdjFYQTZ6RjF2b2hUSGtlOFE?oc=5",
-      "description": "한화오션, 칠레 현지 맞춤 설계된 호위함·잠수함 소개 한화그룹",
-      "published": "2026-12-07T03:54:18+00:00",
-      "source": "한화오션 (국내)",
-      "id": "385f527837d0ab84",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-07 12:54",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
-      "title": "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLSThLNHdLb19kb3hDVWtjT2FvWnZIS1FYWGs0MlNnMFcwaFFzWm01V0VSeEZWd3ZWRHJpY2p5RVB3ZUVxN280RElSdF9RTHhiY3MxeVNB?oc=5",
-      "description": "한화오션, 칠레 해군에 맞춤형 호위함·잠수함 제안…교두보 마련 매일경제",
-      "published": "2026-12-07T03:30:08+00:00",
-      "source": "한화오션 (국내)",
-      "id": "48496e7aa9c85b4b",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-07 12:30",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
       "title": "호위함·잠수함 앞세운 한화오션… K-해양방산, 태평양 넘어 칠레로 - 아시아경제",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VdXRZWEFkYXNOTXl6VHVaVThtdVhHUXNESG13OUFERldlTmU1ei13Q05jUjh0WHJmejd6M0RyUFVHeTBwdlE4UGdtRWJyM2tNenctR2sxel8zbWRHVmhxdQ?oc=5",
       "description": "호위함·잠수함 앞세운 한화오션… K-해양방산, 태평양 넘어 칠레로 아시아경제",
@@ -1647,60 +1624,12 @@
       ]
     },
     {
-      "title": "한화오션, 칠레서 해양방산 세일즈…맞춤형 호위함·잠수함 소개 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lTV9IaXZ5VjFtRkR5YXRfYjg2d3NDWXpXaU85MDN1QXN0YzJtbWpleXQ0NFE2ZmoxRTJUS182eDRhcHdfVHdXMWQyRFlFYWIyN0RxUVNMa0JFOFHSAWBBVV95cUxQQkZZNldUSjc2VkFRMWlJemxSZklScWtoNEhqSjRObXRoWkFnbURwSVBPNDNPZTR3dzROSjNlZjhKa2NiMVE0RGpxNVBpVkc2Q1pYX3V5R2htbHZmdTVUVFA?oc=5",
-      "description": "한화오션, 칠레서 해양방산 세일즈…맞춤형 호위함·잠수함 소개 연합뉴스",
-      "published": "2026-12-07T03:06:23+00:00",
-      "source": "한화오션 (국내)",
-      "id": "292d82c454dbfc26",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-07 12:06",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
       "title": "한화오션, 칠레서 해양방산 세일즈…맞춤형 호위함·잠수함 소개 - 연합뉴스 한민족센터",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wa0NWVk9iXzhhSWdldDVsNDc3N0M1Vk9jLVY3bWJGbFFWMUxNcXZQamlYT1lQWW5CSUQwQTNZcXMyLXFKaEsyS210T2tPWmZ3ODdTb2wyWG9idjdGLTdxQlFHRlN4akNPN3g0X25yX0VWaUpr?oc=5",
       "description": "한화오션, 칠레서 해양방산 세일즈…맞춤형 호위함·잠수함 소개 연합뉴스 한민족센터",
       "published": "2026-12-07T03:06:23+00:00",
       "source": "한화오션 (국내)",
       "id": "16bebc88dd9e8369",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-07 12:06",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
-      "title": "한화오션, 칠레서 해양방산 세일즈…맞춤형 호위함·잠수함 소개 - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pTzVsMlM5RkVzYUZhajBYSVBDMWRBdDBSdHcyTzBhQXlaT1pRenlheDM0SE1hYVVXZVJhaWlyNWM0eTZtZFNfUk1KR3IxWHZpWnc?oc=5",
-      "description": "한화오션, 칠레서 해양방산 세일즈…맞춤형 호위함·잠수함 소개 매일경제 마켓",
-      "published": "2026-12-07T03:06:23+00:00",
-      "source": "한화오션 (국내)",
-      "id": "ccdfb997167b69db",
       "relevance": 75,
       "companies": [
         "한화오션"
@@ -1767,12 +1696,12 @@
       ]
     },
     {
-      "title": "한화오션, 칠레 맞춤형 호위함·잠수함 공개…중남미 방산시장 공략 - 아주경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIQWdNcGxOenB5c3N5ejM4Y0NhMk9RUk1fUHNKMHBjUG1CaVMtSk1wMjk0OWZqamhIQlVIbTBsRDNISmV1X0hYRzV5WTVqaEJ4aXZZUEJYRzdGd9IBWEFVX3lxTFBNVmlpNDdXT3lIaUlzemtsbkJPT0xXMGxEYUxRTVRYR1ZUeGlfUndOSDZ2Q3NudzJQTElSbG1sRWk5YjlZbWItTlVHYXRXOGVuLWRrOWd5MVY?oc=5",
-      "description": "한화오션, 칠레 맞춤형 호위함·잠수함 공개…중남미 방산시장 공략 아주경제",
-      "published": "2026-12-07T02:10:02+00:00",
+      "title": "한화오션, 칠레 해군총장 만나 호위함·잠수함 세일즈…중남미 특수선 시장 정조준 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05U2E5WFFETHB5RUN2dWNRcEh2RGlmTGpHSWZjYzQyVFY2U0o4MmhGNGtYREdOVW1oZ2xkSXJjY0NZQm1tTjlDeDZhR3NkMFdmZHlIbUI3TVN6anVsODJWZdIBeEFVX3lxTFBxMlhaRWlxVUp5b1FNeWQ0bGN0WUkydzJFcmxxUjBIbEF1a0RCRHZTMExScGQ5QmJiOFAxYWN3SS1iYnBaSHJUaVRhdEpORXZpYnY3dDR6VzBYeGU5QkUtdnptQ2xCX1l0X3BjS3h3R3NEU1U5cWlncQ?oc=5",
+      "description": "한화오션, 칠레 해군총장 만나 호위함·잠수함 세일즈…중남미 특수선 시장 정조준 뉴시스",
+      "published": "2026-12-05T08:00:00+00:00",
       "source": "한화오션 (국내)",
-      "id": "df49e96d3a32ae69",
+      "id": "54cd6d560c1b770a",
       "relevance": 75,
       "companies": [
         "한화오션"
@@ -1781,31 +1710,7 @@
       "countries": [],
       "program_stage": "관련 동향",
       "new_today": false,
-      "published_ko": "2026-12-07 11:10",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
-      "title": "한화오션·코트라, 칠레 해군 제독과 ’잠수함·호위함 사업’ 비공개 회담…韓정부 지원 의사 전달 By The Guru - Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GR1ZoWVk5RFZTdEN1eHZOR0daa2hRZHdEd1V3WFFBYnFDdzN1dUtaTG9DRmNUeHVac0VzZl9VR1JBZC0zN3lRZUFvTlhfTDV5SnV4OVAzOG9IR0NQMGZ5eUNzSFUtTzdJSTFhZHdETjg?oc=5",
-      "description": "한화오션·코트라, 칠레 해군 제독과 ’잠수함·호위함 사업’ 비공개 회담…韓정부 지원 의사 전달 By The Guru Investing.com 한국어",
-      "published": "2026-12-04T05:10:00+00:00",
-      "source": "한화오션 (국내)",
-      "id": "974057b5a6dd6bdb",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-04 14:10",
+      "published_ko": "2026-12-05 17:00",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 4,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -1830,6 +1735,30 @@
       "program_stage": "관련 동향",
       "new_today": false,
       "published_ko": "2026-12-03 08:37",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 4,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "관련 동향"
+      ]
+    },
+    {
+      "title": "Hanwha Ocean Unveils OCEAN 2000 LAFKEN Submarine and FRIGATE 4000 at ExpoNaval 2026 - Naval News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlJSbjV4UmxtdUlEZ0xPcF9qYXhpRFlxbEc5YVFILXB0aWMwTGpGbS0zNVFFQW1mUFUxS0hMdG8xbzVKTFRhWEJ6Yl96NktIX1llYWpZaUVpTzRJcWhQWDdoZ3B0cVFXSFNyTGxLeXhRaW5wSjk5WTBuWVF0Q3cxMWVNMUd1MXdsRDJpTDdhTzRxdnRkUlFGWF9xLTVTaGdWczR3QWlVc3c?oc=5",
+      "description": "Hanwha Ocean Unveils OCEAN 2000 LAFKEN Submarine and FRIGATE 4000 at ExpoNaval 2026 Naval News",
+      "published": "2026-12-02T14:48:14+00:00",
+      "source": "Naval News",
+      "id": "ce565d3875000696",
+      "relevance": 75,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-02 23:48",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 4,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
