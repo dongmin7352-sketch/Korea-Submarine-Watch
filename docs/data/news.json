@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23T12:01:24.632468+09:00",
-  "updated_at_ko": "2026-12-23 12:01",
-  "today": "2026-12-23",
+  "updated_at": "2026-12-24T11:59:20.447523+09:00",
+  "updated_at_ko": "2026-12-24 11:59",
+  "today": "2026-12-24",
   "sources": [
     {
       "source": "한화오션 (국내)",
       "query": "한화오션 잠수함",
-      "found_today": false,
-      "count_today": 0,
+      "found_today": true,
+      "count_today": 2,
       "error": null
     },
     {
       "source": "HD현대중공업 (국내)",
       "query": "HD현대중공업 잠수함 OR 현대중공업 잠수함",
-      "found_today": false,
-      "count_today": 0,
+      "found_today": true,
+      "count_today": 1,
       "error": null
     },
     {
@@ -195,34 +195,6 @@
       ]
     },
     {
-      "title": "[뉴스워커_HD현대중공업] 페루서 잠수함·상선 협력 확대…공동건조 함정 2척 첫 인도 - 뉴스워커",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LV20zMjVXWUtkSnIzSEFBYkY5ZUFoODJUTl9jNzNDWkRjQ3VOSklsUEZxMnlyb3ZwX2hZbnZDbDkyaFNwUXU1V3k5U19FZGltamdyTl9OaXR1ZDhJMGlBMjBuQ2l4Y1JkTl81X1ZCMjHSAXRBVV95cUxOdDduM3E2SFQ1Ykl1MzFjdEFxdV9GWnVuN3F0RHVfWlhHUmI2YmdUblRyMGJWRnpkODRJQktPWGpCRk1kakVOY1NLcU1PakFPbkpxZ1QxaG9RNi0xTnliQXpLWmREbFB0LWY4b1JUU2daRWtYLQ?oc=5",
-      "description": "[뉴스워커_HD현대중공업] 페루서 잠수함·상선 협력 확대…공동건조 함정 2척 첫 인도 뉴스워커",
-      "published": "2026-12-19T00:34:45+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "6337f780266fca5f",
-      "relevance": 98,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "건조/시험",
-      "new_today": false,
-      "published_ko": "2026-12-19 09:34",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "사업/수출",
-        "대상국: 🇵🇪 페루",
-        "건조/시험"
-      ]
-    },
-    {
       "title": "HD현대중공업 잠수함 수출, 페루서 2조원 2척 공동건조 합의 - 공감신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yYk4wTnktSWJ3SmFDM1ZFV1lGX21QWWc0bC1OMkY1MEk5MlNweWRLZlBlY0JZMnZBdERnRmtEeWxPaF9jeVhPWXdZcmNUV2RBSXFQc2J3NGMwUW0tdGFJNG9VeHNRbklI?oc=5",
       "description": "HD현대중공업 잠수함 수출, 페루서 2조원 2척 공동건조 합의 공감신문",
@@ -276,34 +248,6 @@
         "사업/수출",
         "대상국: 🇵🇪 페루",
         "건조/시험"
-      ]
-    },
-    {
-      "title": "HD현대중공업, 페루서 첫 해외 공동건조 함정 인도…‘2조원 잠수함’ 수주 정조준 - 더글로벌기빙뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tTDg2M3l2QU54d3prcVB2YjIwbVVnVEs2RVRZcjhMSVctM0F6eUlMN2xsQ25IUE9WMzFaekdCSmI1UjlPdm5odWNmaWZEWC1tUkViVA?oc=5",
-      "description": "HD현대중공업, 페루서 첫 해외 공동건조 함정 인도…‘2조원 잠수함’ 수주 정조준 더글로벌기빙뉴스",
-      "published": "2026-12-18T07:52:00+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "d2d962559da4d16d",
-      "relevance": 98,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "계약/선정",
-      "new_today": false,
-      "published_ko": "2026-12-18 16:52",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "사업/수출",
-        "대상국: 🇵🇪 페루",
-        "계약/선정"
       ]
     },
     {
@@ -364,11 +308,11 @@
     },
     {
       "title": "HD현대중공업, 페루서 첫 공동건조 함정 인도… 다음은 1600t급 잠수함 - 뉴스로드",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52cnFRa0NQdWMzOXFDRlVYWEJkVFVZdkU3TVZhWjFHeDI0UUJ2S3FZZVBVdEp6Z1JJZ1hib09wbDNHQmRsRE5HWUVmenptZmh1ZGREU1Z3VWJhM3VIVnB4dUZUS2xCOWF1UDlj0gFvQVVfeXFMUElvMTAwWGNFUDJzakVaV0dhdDh0YVpocHN6NG12SHpQRjg1dWZ2ZklUOG4zcVVyNHVMZnpZT2JIa1RTT1QySmc3Zk1nLUtzbWkzM3REYzZkbGhPcTJQaWF3NWxvVnlpUFF1ZFpwdWY4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSEJURkt6SWs5QnVDQ0VWWGRYMGRPbnI4QVV6SDBhV0UwOFBvWW1vT3hhd2tpMHd2YXAyT0N4YkN2akV5aVJHQ3dhUlg2NGZ6ekNWNVF6b0pkSjVQZjZUTlRxSW5YZVdLRGRVWtIBb0FVX3lxTFBJbzEwMFhjRVAyc2pFWldHYXQ4dGFaaHBzejRtdkh6UEY4NXVmdmZJVDhuM3FVcjR1TGZ6WU9iSGtUU09UMkpnN2ZNZy1Lc21pMzN0RGM2ZGxoT3EyUGlhdzVsb1Z5aVBRdWRacHVmOA?oc=5",
       "description": "HD현대중공업, 페루서 첫 공동건조 함정 인도… 다음은 1600t급 잠수함 뉴스로드",
       "published": "2026-12-18T04:20:44+00:00",
       "source": "HD현대중공업 (국내)",
-      "id": "318975b5b49051d9",
+      "id": "c7f9dd64c3202483",
       "relevance": 98,
       "companies": [
         "HD현대중공업"
@@ -380,6 +324,34 @@
       "program_stage": "건조/시험",
       "new_today": false,
       "published_ko": "2026-12-18 13:20",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: HD현대중공업",
+        "사업/수출",
+        "대상국: 🇵🇪 페루",
+        "건조/시험"
+      ]
+    },
+    {
+      "title": "HD현대중공업, 페루서 첫 잠수함 수출 눈앞…2조원 규모 공동 건조 추진 - 소셜밸류",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IT3RTTzBNSWxwQmNaYXNyellPejY0Ti1qUXNYaUl3eGVuZU0wNy1pYm9JV3RMXzZSOWlkUHY0RHdkWGZOS2c1OUFOWF9hUDkzOXNwbnJYX3lzWXV4M1F5N2s3c9IBbEFVX3lxTE1YSFFreHF2eUpKbjdNVjJBSmhkQ1pCUjdfd05odXdGcUZFY0Q3bHk2OHFpY29nTjdjNHdUclRmazk4OFF5REFXUTFhdUtJLXFrMTFGcThQVEwyem53S3lYQlpCTm5kSkJ3OUlqQQ?oc=5",
+      "description": "HD현대중공업, 페루서 첫 잠수함 수출 눈앞…2조원 규모 공동 건조 추진 소셜밸류",
+      "published": "2026-12-18T02:54:55+00:00",
+      "source": "HD현대중공업 (국내)",
+      "id": "59fca0f4f5ee6e2e",
+      "relevance": 98,
+      "companies": [
+        "HD현대중공업"
+      ],
+      "competitors": [],
+      "countries": [
+        "🇵🇪 페루"
+      ],
+      "program_stage": "건조/시험",
+      "new_today": false,
+      "published_ko": "2026-12-18 11:54",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -447,12 +419,68 @@
       ]
     },
     {
-      "title": "페루 첫 함정 인도한 HD현대중공업, 잠수함·상선으로 협력 넓힌다 - 마켓잉크",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BbGxIM05Rb2wzWUJ4NGY5UkoxNjBPNS1FVGtxQWFZMWI3VF9KOVQtRmZ5Y3o2emMwd1U3eXdfazBHV3RkRnhBRWdvbW9ubloteXByLW1XdFozZGRac2k5aVZTc3pDQ0NzazUxRi1HOA?oc=5",
-      "description": "페루 첫 함정 인도한 HD현대중공업, 잠수함·상선으로 협력 넓힌다 마켓잉크",
-      "published": "2026-12-18T00:50:41+00:00",
+      "title": "HD현대중공업, 페루 공동건조 함정 첫 인도…잠수함·상선 협력 확대 - 로이슈",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwSWdNOTB5MnZFeE9YNnZhZmcxMFNpYTNIaXdLV2dZeUpuUnRyRWdwM0VqUWtvMXRCSV9GcERfY1NiM1Y3T2NkU0FXeW55UTV5elNzb0k3Wm1JdUtPNTFPS09rcThYNTJNU0Rlbm42bVNtM3VvY3VkV09B?oc=5",
+      "description": "HD현대중공업, 페루 공동건조 함정 첫 인도…잠수함·상선 협력 확대 로이슈",
+      "published": "2026-12-18T01:27:27+00:00",
       "source": "HD현대중공업 (국내)",
-      "id": "0ccdf9eb7be65eaf",
+      "id": "a7e08954c58a2af9",
+      "relevance": 98,
+      "companies": [
+        "HD현대중공업"
+      ],
+      "competitors": [],
+      "countries": [
+        "🇵🇪 페루"
+      ],
+      "program_stage": "건조/시험",
+      "new_today": false,
+      "published_ko": "2026-12-18 10:27",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: HD현대중공업",
+        "사업/수출",
+        "대상국: 🇵🇪 페루",
+        "건조/시험"
+      ]
+    },
+    {
+      "title": "HD현대중공업, 페루서 첫 해외 공동건조함정 인도…\"잠수함도 건조\" - 뉴스락",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWRFp3WURERWRCbXBSOThDeWFwRzhfa0J0Tl8wU3BWREk0cnZVQ3FPMTMwVnQ1dFM4OGZtYUhfbWdqQlB5RXdPSkNkNmZfdWZRMkZya1llbnFvUDVjaWlyQ1VBY3ZMY2lHN1ZQSQ?oc=5",
+      "description": "HD현대중공업, 페루서 첫 해외 공동건조함정 인도…\"잠수함도 건조\" 뉴스락",
+      "published": "2026-12-18T01:07:35+00:00",
+      "source": "HD현대중공업 (국내)",
+      "id": "973d8d59c4edb02e",
+      "relevance": 98,
+      "companies": [
+        "HD현대중공업"
+      ],
+      "competitors": [],
+      "countries": [
+        "🇵🇪 페루"
+      ],
+      "program_stage": "건조/시험",
+      "new_today": false,
+      "published_ko": "2026-12-18 10:07",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: HD현대중공업",
+        "사업/수출",
+        "대상국: 🇵🇪 페루",
+        "건조/시험"
+      ]
+    },
+    {
+      "title": "HD현대중공업, 페루서 일냈다…함정 인도에 잠수함·상선까지 협력 확대 - 경인방송 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02MXJWdFBFMFRtVU9jSzlqdGtBZFNPc2RlQnhnVTFQa0QtVVJabVJjMkdrY3Y0TEF4dk1FeTV2eHJycWxCRkltT3hxck9uN3lUSHdoQW9XR2FrMV85eGx6X1g1enjSAWhBVV95cUxPNVQ3WUM2NWw5Sk94THllcVNKVnVrQklKQVh1Q1VkbXFFLTAzVGYwMXBoZGd4MFBJOVJ4elJkWm5VUVI2bDlfRlZ2cWJHNEpQU3pLcUlkOGtnQ2FPbFlGX0ltTkkxZzFrbw?oc=5",
+      "description": "HD현대중공업, 페루서 일냈다…함정 인도에 잠수함·상선까지 협력 확대 경인방송 뉴스",
+      "published": "2026-12-18T00:37:31+00:00",
+      "source": "HD현대중공업 (국내)",
+      "id": "7ed20f2645da8f42",
       "relevance": 98,
       "companies": [
         "HD현대중공업"
@@ -463,7 +491,7 @@
       ],
       "program_stage": "인도/취역",
       "new_today": false,
-      "published_ko": "2026-12-18 09:50",
+      "published_ko": "2026-12-18 09:37",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -840,33 +868,6 @@
       ]
     },
     {
-      "title": "HD현대중공업, 페루 거점 중남미 잠수함 시장 공략 - 뉴스로드",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85QmltczgxTFlZQ2NIQWRsaFBFeXZRbk8zaE0wZm9CTWY0dmRWdjNwMklJTWRsNi1NN3pqdXl1c3o1NHpCRDFKeURYbnJIR01XczIxUWVwaEtxVVAzWTZHcGtsTHRJUkRJMnJB0gFvQVVfeXFMTXl5dTV0YlYxMnVXZmstM2tTQlgtMXdqcTBnR2NPZnhqM3RKVUxyNkhjLVVZN2ZoMWF1MkVjZHpwcmRjMTRtUnFWZU1COU9waXpEeUk5N0IzUzNTOWNQMkczZGZ5NUFmTXQ1a1FYLV9Z?oc=5",
-      "description": "HD현대중공업, 페루 거점 중남미 잠수함 시장 공략 뉴스로드",
-      "published": "2026-12-22T06:56:36+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "dced0933a29e17ab",
-      "relevance": 83,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-22 15:56",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "대상국: 🇵🇪 페루",
-        "관련 동향"
-      ]
-    },
-    {
       "title": "HD현대중공업, 페루 2조원대 잠수함 사업 추진…울산 조선산업에 새 성장동력 - 영남경제",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83SGxKSUxpai1sM0d2cXplTnAtcmZHc05KYmZRYXdKUDVVejdmdmR0bGJxUmNCeEp0OVpqVzYxTUxMMVNTYkhnZmp6eUIzY2RZYVJjZV9ReGE1MWQ0ZnZXM25RVFpzU2c?oc=5",
       "description": "HD현대중공업, 페루 2조원대 잠수함 사업 추진…울산 조선산업에 새 성장동력 영남경제",
@@ -921,6 +922,33 @@
       ]
     },
     {
+      "title": "HD현대중공업, 페루서 잠수함 2척 공동 건조…2조 원 추산 - KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LUVUwUXZpbXJ3THBOOGlzY3cxdjNJSHhrakRhVlhJbUlqOGRKT3hHTW1tU3VWN1ozU0dhTkY1dzhLaVNzVHhnekRZdDhYQ0d3bl9ZeVlYQmdPSzA?oc=5",
+      "description": "HD현대중공업, 페루서 잠수함 2척 공동 건조…2조 원 추산 KBS 뉴스",
+      "published": "2026-12-21T02:08:00+00:00",
+      "source": "HD현대중공업 (국내)",
+      "id": "b2d9a1aeb5a0b813",
+      "relevance": 83,
+      "companies": [
+        "HD현대중공업"
+      ],
+      "competitors": [],
+      "countries": [
+        "🇵🇪 페루"
+      ],
+      "program_stage": "건조/시험",
+      "new_today": false,
+      "published_ko": "2026-12-21 11:08",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: HD현대중공업",
+        "대상국: 🇵🇪 페루",
+        "건조/시험"
+      ]
+    },
+    {
       "title": "HD현대중공업, 페루 잠수함 2척 공동건조 속도...인력양성·기술이전 센터 설립 - 더구루",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81VVlnNnVQOVhORTV2anJFeEh2WmZlWnJTRjJRSjFxdVNCcGxLQS1td2Z3b2NtSUxEQkRkQlR2TDltbFA2clBuM09Wc25iZUxYbGtSZldoUGtlTndpdlE?oc=5",
       "description": "HD현대중공업, 페루 잠수함 2척 공동건조 속도...인력양성·기술이전 센터 설립 더구루",
@@ -938,33 +966,6 @@
       "program_stage": "건조/시험",
       "new_today": false,
       "published_ko": "2026-12-21 10:01",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "대상국: 🇵🇪 페루",
-        "건조/시험"
-      ]
-    },
-    {
-      "title": "HD현대중공업, 페루서 잠수함 2척 공동 건조…2조 원 추산 - KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tdkF6RFVpczFtUFotTUpxQ2xiVmZhR1BxSk1ZSGozMHZtZVlXeGZsVW42ZDBsRk5PTEtJdTRYcE1mWlV4aXo5aXR0TTlGeXRNMWp4X2FVLTJiY2M?oc=5",
-      "description": "HD현대중공업, 페루서 잠수함 2척 공동 건조…2조 원 추산 KBS 뉴스",
-      "published": "2026-12-20T22:59:00+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "17a0114d26bea769",
-      "relevance": 83,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "건조/시험",
-      "new_today": false,
-      "published_ko": "2026-12-21 07:59",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -1083,9 +1084,9 @@
       ]
     },
     {
-      "title": "[특징주] 페루 잠수함 2조원 사업 기대…HD현대중공업 6.18%↑, 조선주 동반 강세 - https://www.moneystorm.kr/",
+      "title": "[특징주] 페루 잠수함 2조원 사업 기대…HD현대중공업 6.18%↑, 조선주 동반 강세 - moneystorm.kr",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15X2tfU1poaU01QjJjVV9sdGgxcEk1STdnNGlWRDZhaUJXdXFaOWdIQVJ3YzlpZjRTWjh4NHpQQ2ZMZFZESFFEOHZoRlA4b1ZhcU1DdVRQelBvNV9JMmhGTy1BcTRoM2JHYWc?oc=5",
-      "description": "[특징주] 페루 잠수함 2조원 사업 기대…HD현대중공업 6.18%↑, 조선주 동반 강세 https://www.moneystorm.kr/",
+      "description": "[특징주] 페루 잠수함 2조원 사업 기대…HD현대중공업 6.18%↑, 조선주 동반 강세 moneystorm.kr",
       "published": "2026-12-18T08:13:33+00:00",
       "source": "HD현대중공업 (국내)",
       "id": "1b6e4aacbb76822c",
@@ -1110,6 +1111,33 @@
       ]
     },
     {
+      "title": "HD현대중공업, 페루와 차세대 잠수함 사업·상선 건조 협력 나선다 - 핀포인트뉴스",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VZkVESlFydTB2RkJCYk04WGxjRkpFZkVzUjI1Q1dnbldlQXA1MExDRmc2TGltVnVoN3l6MzNSLXo0SkVlcWVGOVBJYzhDWkNod2lkUlF5UG00WF9VemtkVFZ1alFLUW04cmZWalFxQnlVVUXSAXdBVV95cUxNWHJQY1FZMlVEaHBrNDN5T0N0cUlIbVFRVVNvMFVfa0tibXhfekREaXI3blBvOUNXaXBUaFVYam9GcnBUTlhjZm1jeV9sby0tb0tHb0Rud3F3WGcwWGUwVFVhVExuMU04WFl6N1F4Q0dKbUcyaDR5aw?oc=5",
+      "description": "HD현대중공업, 페루와 차세대 잠수함 사업·상선 건조 협력 나선다 핀포인트뉴스",
+      "published": "2026-12-18T06:28:01+00:00",
+      "source": "HD현대중공업 (국내)",
+      "id": "a1dd619557b70132",
+      "relevance": 83,
+      "companies": [
+        "HD현대중공업"
+      ],
+      "competitors": [],
+      "countries": [
+        "🇵🇪 페루"
+      ],
+      "program_stage": "건조/시험",
+      "new_today": false,
+      "published_ko": "2026-12-18 15:28",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: HD현대중공업",
+        "대상국: 🇵🇪 페루",
+        "건조/시험"
+      ]
+    },
+    {
       "title": "HD현대중공업, 페루 현지 조선·방산 협력 확대…잠수함·상선 공동건조 추진 - 스트레이트뉴스",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5OHgyeS1iRHM1bnkxVDRSTS1xdThzNDF2NVBPQm9hM2o1anpCWGVvSlBXVjg1RF9wbmlyU0hGM1I5U09CY0xJNFEydDQxTF9Wd1hGUTNNZzRnNEZoSWVGYTRTRXJtNUw5Rk9xRHRNUWt3SFXSAXdBVV95cUxNRmNmM3dYUkxxZGpnUERMSXExYmFDZU00dUlHNlRsc256cUJTc1hfblR4NnFjYjRHcVhNT3NWQXFaQm5wSjlBalVTbE1Gck9xalNQM3gxRXBaU2VHcHY0Z0ZaUWFBdW1ydWFvZ052N3JUX1VGUVRMaw?oc=5",
       "description": "HD현대중공업, 페루 현지 조선·방산 협력 확대…잠수함·상선 공동건조 추진 스트레이트뉴스",
@@ -1127,61 +1155,6 @@
       "program_stage": "건조/시험",
       "new_today": false,
       "published_ko": "2026-12-18 15:24",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "대상국: 🇵🇪 페루",
-        "건조/시험"
-      ]
-    },
-    {
-      "title": "HD현대중공업·HD현대, 페루서 잠수함과 상선 분야까지 협력 확대·필리핀서 ‘첫 건조 선박’ 명명식 개최 - 여성소비자신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vN0cyRnJVcVJ1d1N3LTFWUjNfZGZrODlVS1pmaVJLbXJsbmZmb2dDd2V2YndnR1VRV1pRVXpOVk5fVjlESnNLMzIxOGRBM1BaSktxNVNidUkzNVR3dnZMSmh1VDRUOUE?oc=5",
-      "description": "HD현대중공업·HD현대, 페루서 잠수함과 상선 분야까지 협력 확대·필리핀서 ‘첫 건조 선박’ 명명식 개최 여성소비자신문",
-      "published": "2026-12-18T06:06:35+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "2cd65c48f485d982",
-      "relevance": 83,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇭 필리핀",
-        "🇵🇪 페루"
-      ],
-      "program_stage": "건조/시험",
-      "new_today": false,
-      "published_ko": "2026-12-18 15:06",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "대상국: 🇵🇭 필리핀, 🇵🇪 페루",
-        "건조/시험"
-      ]
-    },
-    {
-      "title": "[WIKI 방산] HD현대중공업, 페루 잠수함·상선까지 정조준…K-함정 공동건조 모델 확장 - 위키리크스한국",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jLUVPN2ZPVk9TdFdneHNYMmlNOU55MWktaWhtX0FOR3VZdmFELWlVQ3BTNm83bEUtdG8zNnZURzFJTmJNdUxOUjFDaDF5OGVrZFdEWGtSdlRucF9xYjRBeXczdWN2aWU2dG1MLUs0aUY?oc=5",
-      "description": "[WIKI 방산] HD현대중공업, 페루 잠수함·상선까지 정조준…K-함정 공동건조 모델 확장 위키리크스한국",
-      "published": "2026-12-18T05:58:00+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "3538e4952c1fa868",
-      "relevance": 83,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "건조/시험",
-      "new_today": false,
-      "published_ko": "2026-12-18 14:58",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -1354,12 +1327,12 @@
       ]
     },
     {
-      "title": "HD현대중공업, 페루서 2조원대 잠수함 공동건조 추진…중남미 시장 진출 속도 - 해사신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82TWFoYTZqWjZNY3RJdjM1MDQ0d2tieDhWNDRhTDJMa3dEX19OUXFpc2VjMXBrRXg4SkZhaTNuR0RCVzNMTm9ZODNiNGdJM01ield0eEFnZy1LaVRYVE9OWFdFal9nYjV5OFdJ?oc=5",
-      "description": "HD현대중공업, 페루서 2조원대 잠수함 공동건조 추진…중남미 시장 진출 속도 해사신문",
-      "published": "2026-12-18T02:15:52+00:00",
+      "title": "수상함 이어 잠수함까지…HD현대중공업, 페루와 조선·방산 동맹 격상 - 주간한국",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kWnFoRkFuVGRnQU9fS05hOWp5aWRTLUR4a2d2eTZscF9nb3huTXp6MU5lMGZidVdPcGdFLUcwd1ZIdC1XZ2RkYzRNMTBKc1JHekFMUkIwR0RxUW9abE41OGRnRGRpZ1B4MGdJazEzOTTSAXRBVV95cUxPYXM2bFo5UFB4MXFtY2ZPem5SblpvQldyRHFYS2t6SUNPbkdCTkwxT2dETXU4MzZHck80bHZQdHBpdnB3NnN1RDllTGlUQXJqOF9MUVRiR0hMZGZVZHpzRWpfR3N2eVJDem1IcWxyeFNrc0Z2UQ?oc=5",
+      "description": "수상함 이어 잠수함까지…HD현대중공업, 페루와 조선·방산 동맹 격상 주간한국",
+      "published": "2026-12-18T02:10:58+00:00",
       "source": "HD현대중공업 (국내)",
-      "id": "6b38dda47177d630",
+      "id": "329c55791ce5c4c2",
       "relevance": 83,
       "companies": [
         "HD현대중공업"
@@ -1368,16 +1341,16 @@
       "countries": [
         "🇵🇪 페루"
       ],
-      "program_stage": "건조/시험",
+      "program_stage": "관련 동향",
       "new_today": false,
-      "published_ko": "2026-12-18 11:15",
+      "published_ko": "2026-12-18 11:10",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
       "tags": [
         "기업 언급: HD현대중공업",
         "대상국: 🇵🇪 페루",
-        "건조/시험"
+        "관련 동향"
       ]
     },
     {
@@ -1408,12 +1381,12 @@
       ]
     },
     {
-      "title": "HD현대중공업, 페루서 2조 규모 잠수함 2척 공동건조 추진 - SBS Biz",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdGNVRDUyUVJnc0MtYjNoZnp4ZVYyODl0VnFLNC1zdGlVZWdHX1JfUzV3ZTd4X0FuLUZNTWJZVjdicmt3TWR0TjlORUFHZS1jX1F30gFYQVVfeXFMTnNrNUJUTm9iRUlWdmtySF9QMThpZnNjX3dKVFlQQ05PQkV0XzFSQS1tRmIwRU5uMzZkWXFVdDZMcy1FQ1lXMm5QZGoyYS1IYzdweE1LQU9MYQ?oc=5",
-      "description": "HD현대중공업, 페루서 2조 규모 잠수함 2척 공동건조 추진 SBS Biz",
-      "published": "2026-12-18T01:46:00+00:00",
+      "title": "HD현대중공업, 페루서 해외 함정 첫 공동건조 성공…잠수함·상선으로 협력 확대 - 나눔경제뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VUVBGUF9TZXJfdDRxc3F3eHZSblVSNDVwUTZpWXJWY0N4bjBlUTdpdFU0N1BnQlJOQWNPc0otdVBhOHlmZmxWM1lzTFRkRjhjZV9IQWtNcDJ3d2dVZHltUlQ2MzlHc0JBdUlIbw?oc=5",
+      "description": "HD현대중공업, 페루서 해외 함정 첫 공동건조 성공…잠수함·상선으로 협력 확대 나눔경제뉴스",
+      "published": "2026-12-18T01:54:10+00:00",
       "source": "HD현대중공업 (국내)",
-      "id": "356d0687e3dc469e",
+      "id": "972124e2369a6d9d",
       "relevance": 83,
       "companies": [
         "HD현대중공업"
@@ -1424,7 +1397,7 @@
       ],
       "program_stage": "건조/시험",
       "new_today": false,
-      "published_ko": "2026-12-18 10:46",
+      "published_ko": "2026-12-18 10:54",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -1435,12 +1408,12 @@
       ]
     },
     {
-      "title": "HD현대중공업, 페루서 함정 공동건조 첫 결실 … 잠수함·상선으로 협력 확대 - 워크투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZY0tRUTRNUWtQdjNpX1Y5RjlvTHMxVWRGRUpmMzU3T0locHRvNzBzajFROEVWM1VDNFhZOF9NOWRaNTB4X1FMMFdWcTAydTN3TEtUbVFkQ19PQjljZnZGUnZ4UEZodjN1WHhLZA?oc=5",
-      "description": "HD현대중공업, 페루서 함정 공동건조 첫 결실 … 잠수함·상선으로 협력 확대 워크투데이",
-      "published": "2026-12-18T01:29:00+00:00",
+      "title": "HD현대중공업 페루서 잠수함 2척 공동 건조 추진, 정기선 \"협력 폭 확대\" - 비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5eUpXdElHUnFBZjNyc0hkZG9JS1ZLM1lEZm9RVURiU1o2U2R5LTBjbnhUN2FPVTRDQ0NCalFuNUM5WWJYZWxvVW1uRHNibEFVeTlLYTN5Sl8xTGt0dmJJZzd6bW5YaHp2STRGX1Q2bHQ1dkU?oc=5",
+      "description": "HD현대중공업 페루서 잠수함 2척 공동 건조 추진, 정기선 \"협력 폭 확대\" 비즈니스포스트",
+      "published": "2026-12-18T01:33:54+00:00",
       "source": "HD현대중공업 (국내)",
-      "id": "65c203ffbeca60d8",
+      "id": "879f6587dc1f210e",
       "relevance": 83,
       "companies": [
         "HD현대중공업"
@@ -1451,115 +1424,7 @@
       ],
       "program_stage": "건조/시험",
       "new_today": false,
-      "published_ko": "2026-12-18 10:29",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "대상국: 🇵🇪 페루",
-        "건조/시험"
-      ]
-    },
-    {
-      "title": "HD현대중공업, 페루 1600톤급 잠수함 2척 공동건조 추진 - 월요신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZbkVYdDJvU19ZT0F2TWlBbW5ValQtTEtiQlFvdHJDaG8welRHTzhRNTdXVGZNTEs0TFpDVXVhekg1eUo4RE5fNi1nVWdOZUg3bUZLYl9EMng0WDhiOG5WZy1KMExHZVhFTXc?oc=5",
-      "description": "HD현대중공업, 페루 1600톤급 잠수함 2척 공동건조 추진 월요신문",
-      "published": "2026-12-18T01:17:57+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "e8edbe7515c61826",
-      "relevance": 83,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "건조/시험",
-      "new_today": false,
-      "published_ko": "2026-12-18 10:17",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "대상국: 🇵🇪 페루",
-        "건조/시험"
-      ]
-    },
-    {
-      "title": "HD현대중공업, 페루와 잠수함 공동건조로 협력 강화 - 뉴스웨이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qUE9la0xfWjJCMml1YmViMnFBMEdKZzlDZkxlbVVTZHFPa0xBY1QyelBJOXBuRTBNWU50cjB6YXA1emJUS1JyUlBrVmEyZTVQOWVVRG16ZldyaG1LOUJnbXp4Sm1sYkZqUVE?oc=5",
-      "description": "HD현대중공업, 페루와 잠수함 공동건조로 협력 강화 뉴스웨이",
-      "published": "2026-12-18T01:09:09+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "4bce0219d2da51f1",
-      "relevance": 83,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "건조/시험",
-      "new_today": false,
-      "published_ko": "2026-12-18 10:09",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "대상국: 🇵🇪 페루",
-        "건조/시험"
-      ]
-    },
-    {
-      "title": "HD현대중공업, 페루서 잠수함 2척 공동건조…함정 시장 확대 - 서울신문",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HclhMN2lXUnU0eno2akNlYjhjREZPTmluN0x0ME5iamN2eTVwSzRRaDlUaURveHo2aGlWdDZmT0VWdlljUHFxbEZzUVgyMHMwZzdBdkVRTnN2T1VYUzczaEdlSTh2NnR0YVhiMkw4b2tsc1J6NzlvNDZlZw?oc=5",
-      "description": "HD현대중공업, 페루서 잠수함 2척 공동건조…함정 시장 확대 서울신문",
-      "published": "2026-12-18T01:06:38+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "d81e39cbc75fa0de",
-      "relevance": 83,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "건조/시험",
-      "new_today": false,
-      "published_ko": "2026-12-18 10:06",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "대상국: 🇵🇪 페루",
-        "건조/시험"
-      ]
-    },
-    {
-      "title": "HD현대중공업, 해외 잠수함 첫 진출 … 페루서 2조 규모 2척 현지 건조 - 뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5scTBkQnFNdXR6bGh6TmRNQTUtRGRxQjV0eG9vMU1vekE3dHJwRGd2eTJJd1VqTEN5UHlZSmUtNjBGVmwwWjdjWEhNaDUwc1k4NDNUeEl3Rm56b1BMRTNlRFFfNDFrZkE5TVlwbVAzRVBHZDdaSzdaNHJ0UdIBgAFBVV95cUxOZUJiWVVURzhlNjM5NHZ0Qkd4MzJIRy1mTkhveHA3djFoektVaEE3WGxEMGdDUzRzdWlBR21TNXFoNVE4WmhmbmQxOFJ5dm9hekhEZllIYS0wR2hadE9ZdmpnbE1QLWMtNk1heFJRUVd1ZDhlZlNKVXJSamY4LVQxQQ?oc=5",
-      "description": "HD현대중공업, 해외 잠수함 첫 진출 … 페루서 2조 규모 2척 현지 건조 뉴데일리 경제",
-      "published": "2026-12-18T00:55:46+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "8d9da0bd03eb4533",
-      "relevance": 83,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "건조/시험",
-      "new_today": false,
-      "published_ko": "2026-12-18 09:55",
+      "published_ko": "2026-12-18 10:33",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -1587,6 +1452,33 @@
       "program_stage": "건조/시험",
       "new_today": false,
       "published_ko": "2026-12-18 09:28",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: HD현대중공업",
+        "대상국: 🇵🇪 페루",
+        "건조/시험"
+      ]
+    },
+    {
+      "title": "HD현대중공업, 페루 1500t급 잠수함 현지 건조 승부 띄운다 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRW9hM3JEdkdVMTczUVcyLUdrOG0tOVpxMmpMYjFoNkxhTGc5RDZoZ3ZEOHZNUHhjbHl0R285SjRKRkx1eHlyUndmS1lzQmJlWlBQZjRrWUI0LUM0eGVoYXE0QjJhMDJiVGZjbVBZck03UVFIWDdQckF2U29BSDhjLTdB?oc=5",
+      "description": "HD현대중공업, 페루 1500t급 잠수함 현지 건조 승부 띄운다 글로벌이코노믹",
+      "published": "2026-12-12T08:00:00+00:00",
+      "source": "HD현대중공업 (국내)",
+      "id": "6c3e08a3742856d2",
+      "relevance": 83,
+      "companies": [
+        "HD현대중공업"
+      ],
+      "competitors": [],
+      "countries": [
+        "🇵🇪 페루"
+      ],
+      "program_stage": "건조/시험",
+      "new_today": false,
+      "published_ko": "2026-12-12 17:00",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -1720,12 +1612,84 @@
       ]
     },
     {
+      "title": "美 록히드마틴, 한화오션과 공동 협력…그리스 잠수함 시장 공동 공략 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1maGpwbWFyOG5wME5KSzBjRkJQMXpCMzV1X2xnZGhtTHV3czZGU3NTazJDOUZGUDc3TEU3SlNFODBpZVRBYURra3c0Y3M0OXZBN2J3cV9jdlRXZw?oc=5",
+      "description": "美 록히드마틴, 한화오션과 공동 협력…그리스 잠수함 시장 공동 공략 한국경제",
+      "published": "2026-12-11T08:00:00+00:00",
+      "source": "한화오션 (국내)",
+      "id": "59c4e21db6da2771",
+      "relevance": 75,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-11 17:00",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 4,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "관련 동향"
+      ]
+    },
+    {
       "title": "美록히드마틴, 한화오션과 손잡고 그리스 잠수함 시장 공략 - Chosunbiz",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc1VzdjhjTUhqVENEc0c0MTBBSUtKODcwQVVtZ0lrMzJPVFlrLXJrNVoyQzQ2OUhOQThsaHRoWXNQVGtEaTF5Q0o4Y21vd0dxUTh5enZVSGV6RFZSUXdZcHF2N1RGS1VfVE9UMTBEZms5LVpOZExRUTRBNUxWdEZZT1Bmd2HSAZgBQVVfeXFMTWcza3g5MzhDcE00ODRnVUNwVWdGNm51Z0ZsWjI5elAzZUlwNjROWFhWWllkbmlTa2F3OEhqU182TERBenZzWDIzc3dSRHpqZFI0bHdoNUZYdlFvTGpJeDhmbExQUzJadGlBT1cxNHpRUVlrZHQ3QmxneWdhQW14UDh6WmMySjkxc3VIWVhyc0ZsUWliYXVoNG4?oc=5",
       "description": "美록히드마틴, 한화오션과 손잡고 그리스 잠수함 시장 공략 Chosunbiz",
       "published": "2026-12-11T08:00:00+00:00",
       "source": "한화오션 (국내)",
       "id": "31e8d2e587f43fb5",
+      "relevance": 75,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-11 17:00",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 4,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "관련 동향"
+      ]
+    },
+    {
+      "title": "록히드마틴-한화오션, 그리스 해군 ‘차세대 잠수함 사업’ 협력 체결 - 디지틀조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzc4dWlOM1E4b0NBX2Nsdkp4d2RsYjhCNXdKbVk1ZERfbDE2ZHR3OGc2T0RxZmdJT0Z3dEcxVTN1ajJIUnFyVFZja2F4eUJyRlZDRWVRVzMzazVYQjZ6a0pYUUV3SjZyODZvSm4xLV9jUldXRUM4OURwV2ZfblRLejZlZW9xNW_SAXtBVV95cUxNbl95b3NPZld6bFpWYkd5cEJaOUhrN0RZSGNoUkVScUFHRTg4b2xUM1F5YTMtaks2TTFPMU5iUklaZHdhcFcwcVBDa0JMSTNtcDF3djdnTzBSbnVLUXplNm1Oa3BpTy1yY2FUblE3bUthNXJIYXRZajVVMHc?oc=5",
+      "description": "록히드마틴-한화오션, 그리스 해군 ‘차세대 잠수함 사업’ 협력 체결 디지틀조선일보",
+      "published": "2026-12-11T08:00:00+00:00",
+      "source": "한화오션 (국내)",
+      "id": "6bf59244d4bf802c",
+      "relevance": 75,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-11 17:00",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 4,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "관련 동향"
+      ]
+    },
+    {
+      "title": "한화오션·록히드마틴·오넥스, 그리스 차세대 잠수함 사업 공략 - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tM080SmVGUHZhdHkzbUFmRUhFeEtacmxRODBObVdGVXp3YlJmcTFPazJnZDdWak1vTmlucHVWNWFydV9DUGhYWlJLeXRzQmtlYzg0N05iZFNBOHc1aUdmb0tB?oc=5",
+      "description": "한화오션·록히드마틴·오넥스, 그리스 차세대 잠수함 사업 공략 디지털데일리",
+      "published": "2026-12-11T08:00:00+00:00",
+      "source": "한화오션 (국내)",
+      "id": "4769f8fcdf1277f3",
       "relevance": 75,
       "companies": [
         "한화오션"
@@ -1792,36 +1756,12 @@
       ]
     },
     {
-      "title": "美 록히드마틴, 韓 한화오션·그리스 오넥스와 ‘그리스 차세대 잠수함 사업’ 협력 - 문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JVlpaaGtILTJGaUNjTXFxSFpSOWdhUGt5MUJjbzU3N2NEUTF3akxRWk9pVHlhc05WWWNBaXBQRGpTRDZ6cGszRUx3RHlIcDE2?oc=5",
-      "description": "美 록히드마틴, 韓 한화오션·그리스 오넥스와 ‘그리스 차세대 잠수함 사업’ 협력 문화일보",
+      "title": "한화오션, 록히드마틴과 그리스 차세대 잠수함 사업 진출 추진 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrX3NWZ2dCVXpJSm9RUnZaQnZpOXF0R21XalZuZXFHMHgxNEFfMF8tTFRpanhZVGlJbC1ZLUIwLW5aUXJFd1Y2WE1reUM0ZzQwYVBHd1lXMmMySURP?oc=5",
+      "description": "한화오션, 록히드마틴과 그리스 차세대 잠수함 사업 진출 추진 뉴스핌",
       "published": "2026-12-11T08:00:00+00:00",
       "source": "한화오션 (국내)",
-      "id": "e3ef8936844465da",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-11 17:00",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
-      "title": "한화오션·록히드마틴·오넥스, 그리스 차세대 잠수함 사업 공략 - 디지털데일리",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tM080SmVGUHZhdHkzbUFmRUhFeEtacmxRODBObVdGVXp3YlJmcTFPazJnZDdWak1vTmlucHVWNWFydV9DUGhYWlJLeXRzQmtlYzg0N05iZFNBOHc1aUdmb0tB?oc=5",
-      "description": "한화오션·록히드마틴·오넥스, 그리스 차세대 잠수함 사업 공략 디지털데일리",
-      "published": "2026-12-11T08:00:00+00:00",
-      "source": "한화오션 (국내)",
-      "id": "4769f8fcdf1277f3",
+      "id": "c3087a104d6be4c7",
       "relevance": 75,
       "companies": [
         "한화오션"
@@ -1864,12 +1804,36 @@
       ]
     },
     {
-      "title": "한화오션, 록히드마틴과 그리스 차세대 잠수함 사업 진출 추진 - 뉴스핌",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrX3NWZ2dCVXpJSm9RUnZaQnZpOXF0R21XalZuZXFHMHgxNEFfMF8tTFRpanhZVGlJbC1ZLUIwLW5aUXJFd1Y2WE1reUM0ZzQwYVBHd1lXMmMySURP?oc=5",
-      "description": "한화오션, 록히드마틴과 그리스 차세대 잠수함 사업 진출 추진 뉴스핌",
+      "title": "美 록히드마틴, 韓 한화오션·그리스 오넥스와 ‘그리스 차세대 잠수함 사업’ 협력 - 문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JVlpaaGtILTJGaUNjTXFxSFpSOWdhUGt5MUJjbzU3N2NEUTF3akxRWk9pVHlhc05WWWNBaXBQRGpTRDZ6cGszRUx3RHlIcDE2?oc=5",
+      "description": "美 록히드마틴, 韓 한화오션·그리스 오넥스와 ‘그리스 차세대 잠수함 사업’ 협력 문화일보",
       "published": "2026-12-11T08:00:00+00:00",
       "source": "한화오션 (국내)",
-      "id": "c3087a104d6be4c7",
+      "id": "e3ef8936844465da",
+      "relevance": 75,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "관련 동향",
+      "new_today": false,
+      "published_ko": "2026-12-11 17:00",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 4,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "관련 동향"
+      ]
+    },
+    {
+      "title": "한화오션, 美록히드마틴 맞손…그리스 잠수함 시장 공략 - SBS Biz",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJNUhndmRrYjdJTFV1MFJ6WS1rZGh4NmNvTVJ5eTVTX1NYME9zeFhmOUU2b3VleEdoaklVS243b2NmNGRUVlY5NndrRmpMOGcySkhr0gFYQVVfeXFMUHU0MlU1RDRWaUlnbFBHcEhwZThOTGFXQVZNY2gxOTBoN3hMOUF6R04zMXFzc3FMMERSYUFTeDNPeTJtemUwVWgxQnlnbjN3LVJDRTh6QVpwNQ?oc=5",
+      "description": "한화오션, 美록히드마틴 맞손…그리스 잠수함 시장 공략 SBS Biz",
+      "published": "2026-12-11T08:00:00+00:00",
+      "source": "한화오션 (국내)",
+      "id": "dc2b41c308fd8767",
       "relevance": 75,
       "companies": [
         "한화오션"
@@ -1936,30 +1900,6 @@
       ]
     },
     {
-      "title": "록히드마틴-한화오션, 그리스 해군 ‘차세대 잠수함 사업’ 협력 체결 - 디지틀조선일보",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzc4dWlOM1E4b0NBX2Nsdkp4d2RsYjhCNXdKbVk1ZERfbDE2ZHR3OGc2T0RxZmdJT0Z3dEcxVTN1ajJIUnFyVFZja2F4eUJyRlZDRWVRVzMzazVYQjZ6a0pYUUV3SjZyODZvSm4xLV9jUldXRUM4OURwV2ZfblRLejZlZW9xNW_SAXtBVV95cUxNbl95b3NPZld6bFpWYkd5cEJaOUhrN0RZSGNoUkVScUFHRTg4b2xUM1F5YTMtaks2TTFPMU5iUklaZHdhcFcwcVBDa0JMSTNtcDF3djdnTzBSbnVLUXplNm1Oa3BpTy1yY2FUblE3bUthNXJIYXRZajVVMHc?oc=5",
-      "description": "록히드마틴-한화오션, 그리스 해군 ‘차세대 잠수함 사업’ 협력 체결 디지틀조선일보",
-      "published": "2026-12-11T04:13:06+00:00",
-      "source": "한화오션 (국내)",
-      "id": "6bf59244d4bf802c",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-11 13:13",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
       "title": "[분석] 잠수함에 가려진 한화오션의 진짜 경쟁력 - 데이터솜",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SbFg4aHdrNkxEdVlPN3p3dzRzdUJSRWN3Q1RFLTVoUEpMVTNxelg2YmJROUV1WEt1aDZ4bWpkRGE3dklZZVhPdE03R2E1MjlCNllrazRUZzY4QmZENGZMajY3blVHbm94SDBzSdIBcEFVX3lxTE5FWkMwZFQtTnJkUjM1WWx2cmowYW9qSm1QclltNF9NeHJiVF9LWDB6ZEVuM2VIOU9hWXhwRTdXbm1ucG43aW1BVVVrMXVRNlVrOGxkOTZacjd4SWpfZTQySTJNUGhpWDhWQWlNekdoRE4?oc=5",
       "description": "[분석] 잠수함에 가려진 한화오션의 진짜 경쟁력 데이터솜",
@@ -1999,30 +1939,6 @@
       "program_stage": "관련 동향",
       "new_today": false,
       "published_ko": "2026-12-11 11:32",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 4,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: 한화오션",
-        "관련 동향"
-      ]
-    },
-    {
-      "title": "美 록히드마틴, 한화오션과 공동 협력…그리스 잠수함 시장 공동 공략 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1maGpwbWFyOG5wME5KSzBjRkJQMXpCMzV1X2xnZGhtTHV3czZGU3NTazJDOUZGUDc3TEU3SlNFODBpZVRBYURra3c0Y3M0OXZBN2J3cV9jdlRXZw?oc=5",
-      "description": "美 록히드마틴, 한화오션과 공동 협력…그리스 잠수함 시장 공동 공략 한국경제",
-      "published": "2026-12-11T01:12:56+00:00",
-      "source": "한화오션 (국내)",
-      "id": "59c4e21db6da2771",
-      "relevance": 75,
-      "companies": [
-        "한화오션"
-      ],
-      "competitors": [],
-      "countries": [],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-11 10:12",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 4,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
