@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T11:36:48.129856+09:00",
-  "updated_at_ko": "2026-12-28 11:36",
-  "today": "2026-12-28",
+  "updated_at": "2026-12-29T13:31:59.559766+09:00",
+  "updated_at_ko": "2026-12-29 13:31",
+  "today": "2026-12-29",
   "sources": [
     {
       "source": "한화오션 (국내)",
       "query": "한화오션 잠수함",
-      "found_today": true,
-      "count_today": 1,
+      "found_today": false,
+      "count_today": 0,
       "error": null
     },
     {
@@ -171,7 +171,7 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yYk4wTnktSWJ3SmFDM1ZFV1lGX21QWWc0bC1OMkY1MEk5MlNweWRLZlBlY0JZMnZBdERnRmtEeWxPaF9jeVhPWXdZcmNUV2RBSXFQc2J3NGMwUW0tdGFJNG9VeHNRbklI?oc=5",
       "description": "HD현대중공업 잠수함 수출, 페루서 2조원 2척 공동건조 합의 공감신문",
       "published": "2026-12-18T08:13:29+00:00",
-      "source": "국내 잠수함 수출 종합",
+      "source": "HD현대중공업 (국내)",
       "id": "30b1d1de7a409bc7",
       "relevance": 98,
       "companies": [
@@ -335,34 +335,6 @@
       ]
     },
     {
-      "title": "HD현대중공업, 페루서 일냈다…함정 인도에 잠수함·상선까지 협력 확대 - 경인방송 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02MXJWdFBFMFRtVU9jSzlqdGtBZFNPc2RlQnhnVTFQa0QtVVJabVJjMkdrY3Y0TEF4dk1FeTV2eHJycWxCRkltT3hxck9uN3lUSHdoQW9XR2FrMV85eGx6X1g1enjSAWhBVV95cUxPNVQ3WUM2NWw5Sk94THllcVNKVnVrQklKQVh1Q1VkbXFFLTAzVGYwMXBoZGd4MFBJOVJ4elJkWm5VUVI2bDlfRlZ2cWJHNEpQU3pLcUlkOGtnQ2FPbFlGX0ltTkkxZzFrbw?oc=5",
-      "description": "HD현대중공업, 페루서 일냈다…함정 인도에 잠수함·상선까지 협력 확대 경인방송 뉴스",
-      "published": "2026-12-18T00:37:31+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "7ed20f2645da8f42",
-      "relevance": 98,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "인도/취역",
-      "new_today": false,
-      "published_ko": "2026-12-18 09:37",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "사업/수출",
-        "대상국: 🇵🇪 페루",
-        "인도/취역"
-      ]
-    },
-    {
       "title": "HD Hyundai Heavy Industries Pursues Joint Construction of Two Submarines in Peru, Eyeing First Submarine Export - BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EZEpsN3hpR1ZmQWRYNFFmaE1iWFBLSVVseUVZbzB0RllQeHZtNDR6a3lZamNKRkUwUHJ2Yk1sekNPYVM5aURxaXNfUTVQX1ZJNWZTbkU1eng3SWx1N1p0MjlRTmx3bVRNSzM3SEhxSTFVcWg3VkE?oc=5",
       "description": "HD Hyundai Heavy Industries Pursues Joint Construction of Two Submarines in Peru, Eyeing First Submarine Export BigGo Finance",
@@ -394,7 +366,7 @@
       "title": "1646t 상륙함 페루서 띄운 HD현대중공업, 2조 원 잠수함 첫 수출 추진 - 글로벌이코노믹",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHdaSWxnTUZSYUVub2lBd19zTWdTSXhWSlc0LV9IdTRubDVqUTB5cURWN3BNT01HTWl2LV85dXEteVV3akxpeDdXUVVzV1BVaGpocURZdjBVemFBazRYQ1NqcC1qdkpfeGEzN1lmcWgxMjdSdGlZcnZCLUVqWkJ6ZlNHRjZkZw?oc=5",
       "description": "1646t 상륙함 페루서 띄운 HD현대중공업, 2조 원 잠수함 첫 수출 추진 글로벌이코노믹",
-      "published": "2026-12-16T22:10:15+00:00",
+      "published": "2026-12-17T08:00:00+00:00",
       "source": "HD현대중공업 (국내)",
       "id": "510e316276d4f2ee",
       "relevance": 98,
@@ -407,7 +379,7 @@
       ],
       "program_stage": "관련 동향",
       "new_today": false,
-      "published_ko": "2026-12-17 07:10",
+      "published_ko": "2026-12-17 17:00",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
@@ -500,6 +472,31 @@
         "사업/수출",
         "대상국: 🇵🇪 페루",
         "관련 동향"
+      ]
+    },
+    {
+      "title": "K조선 영토 확장…HD현대 인도·미국, 한화오션 잠수함 승부 By FinancialPost - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02Y2l2WHpxNlBhd0I2cHVqLUNaWXAyRTM3S3ZuUDdtbDJWSnpzc1RSOWlabDlwV3plSEV2NWU2Z0tuZmt1YjRWbHFsNU1xYUV0azB2dlRrWWozdkZMU051ZTNhXzlaTXZFUk5KeG1ZeTE?oc=5",
+      "description": "K조선 영토 확장…HD현대 인도·미국, 한화오션 잠수함 승부 By FinancialPost Investing.com 한국어",
+      "published": "2026-12-28T05:57:00+00:00",
+      "source": "한화오션 (국내)",
+      "id": "a3efe90fbec12318",
+      "relevance": 90,
+      "companies": [
+        "한화오션"
+      ],
+      "competitors": [],
+      "countries": [],
+      "program_stage": "인도/취역",
+      "new_today": false,
+      "published_ko": "2026-12-28 14:57",
+      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
+      "importance": 5,
+      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
+      "tags": [
+        "기업 언급: 한화오션",
+        "사업/수출",
+        "인도/취역"
       ]
     },
     {
@@ -704,33 +701,6 @@
       "program_stage": "관련 동향",
       "new_today": false,
       "published_ko": "2026-12-18 19:55",
-      "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
-      "importance": 5,
-      "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
-      "tags": [
-        "기업 언급: HD현대중공업",
-        "대상국: 🇵🇪 페루",
-        "관련 동향"
-      ]
-    },
-    {
-      "title": "[특징주] 페루 잠수함 2조원 사업 기대…HD현대중공업 6.18%↑, 조선주 동반 강세 - moneystorm.kr",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15X2tfU1poaU01QjJjVV9sdGgxcEk1STdnNGlWRDZhaUJXdXFaOWdIQVJ3YzlpZjRTWjh4NHpQQ2ZMZFZESFFEOHZoRlA4b1ZhcU1DdVRQelBvNV9JMmhGTy1BcTRoM2JHYWc?oc=5",
-      "description": "[특징주] 페루 잠수함 2조원 사업 기대…HD현대중공업 6.18%↑, 조선주 동반 강세 moneystorm.kr",
-      "published": "2026-12-18T08:13:33+00:00",
-      "source": "HD현대중공업 (국내)",
-      "id": "1b6e4aacbb76822c",
-      "relevance": 83,
-      "companies": [
-        "HD현대중공업"
-      ],
-      "competitors": [],
-      "countries": [
-        "🇵🇪 페루"
-      ],
-      "program_stage": "관련 동향",
-      "new_today": false,
-      "published_ko": "2026-12-18 17:13",
       "summary_ko": "AI API 키가 없어 규칙 기반 분석이 표시됩니다. 원문을 열어 핵심 내용을 확인하세요.",
       "importance": 5,
       "assessment": "한화오션/HD현대중공업의 잠수함 수출·사업과 직접 관련된 중요 기사입니다.",
